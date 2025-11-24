@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pelham Clinic - Complete URL Guide</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #6c757d;
+            margin-bottom: 40px;
+        }
+        .portal-section {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-left: 5px solid;
+        }
+        .portal-section.receptionist { border-left-color: #7FFFD4; }
+        .portal-section.patient { border-left-color: #17a2b8; }
+        .portal-section.doctor { border-left-color: #667eea; }
+        .portal-section.pharmacist { border-left-color: #28a745; }
+        .portal-section.admin { border-left-color: #dc3545; }
+        
+        .portal-section h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .url-box {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 10px 0;
+            border: 2px solid #e0e0e0;
+        }
+        .url-box strong {
+            color: #667eea;
+            display: block;
+            margin-bottom: 5px;
+        }
+        .url-link {
+            color: #2c3e50;
+            text-decoration: none;
+            font-family: 'Courier New', monospace;
+            background: #f8f9fa;
+            padding: 8px 12px;
+            border-radius: 5px;
+            display: inline-block;
+            margin: 5px 0;
+        }
+        .url-link:hover {
+            background: #667eea;
+            color: white;
+        }
+        .credentials {
+            background: #d4edda;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+        .credentials p {
+            margin: 5px 0;
+        }
+        .btn-test {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+        .btn-test:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .icon {
+            font-size: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏥 Pelham Clinic ECMS</h1>
+        <p class="subtitle">Complete URL Reference Guide - All Portal Access Links</p>
+
+        <!-- RECEPTIONIST PORTAL -->
+        <div class="portal-section receptionist">
+            <h2><span class="icon">🖥️</span> RECEPTIONIST PORTAL</h2>
+            
+            <div class="url-box">
+                <strong>Login Page:</strong>
+                <a href="receptionist-access.php" class="url-link" target="_blank">
+                    http://localhost/pelham/receptionist-access.php
+                </a>
+            </div>
+            
+            <div class="url-box">
+                <strong>Dashboard:</strong>
+                <a href="receptionist/index.php" class="url-link" target="_blank">
+                    http://localhost/pelham/receptionist/index.php
+                </a>
+            </div>
+            
+            <div class="credentials">
+                <p><strong>Note:</strong> Use credentials created by admin</p>
+            </div>
+            
+            <a href="receptionist-access.php" class="btn-test" target="_blank">Test Receptionist Portal →</a>
+        </div>
+
+        <!-- PATIENT PORTAL -->
+        <div class="portal-section patient">
+            <h2><span class="icon">👤</span> PATIENT PORTAL</h2>
+            
+            <div class="url-box">
+                <strong>Registration Page:</strong>
+                <a href="authentication/register.php" class="url-link" target="_blank">
+                    http://localhost/pelham/authentication/register.php
+                </a>
+            </div>
+            
+            <div class="url-box">
+                <strong>Login Page:</strong>
+                <a href="authentication/login.php" class="url-link" target="_blank">
+                    http://localhost/pelham/authentication/login.php
+                </a>
+            </div>
+            
+            <div class="url-box">
+                <strong>Dashboard:</strong>
+                <a href="patient/index.php" class="url-link" target="_blank">
+                    http://localhost/pelham/patient/index.php
+                </a>
+            </div>
+            
+            <div class="credentials">
+                <p><strong>Note:</strong> Register a new patient account or use existing patient credentials</p>
+            </div>
+            
+            <a href="authentication/register.php" class="btn-test" target="_blank">Register New Patient →</a>
+        </div>
+
+        <!-- DOCTOR PORTAL -->
+        <div class="portal-section doctor">
+            <h2><span class="icon">👨‍⚕️</span> DOCTOR PORTAL</h2>
+            
+            <div class="url-box">
+                <strong>Login Page:</strong>
+                <a href="doctor-access.php" class="url-link" target="_blank">
+                    http://localhost/pelham/doctor-access.php
+                </a>
+            </div>
+            
+            <div class="url-box">
+                <strong>Dashboard:</strong>
+                <a href="doctor/index.php" class="url-link" target="_blank">
+                    http://localhost/pelham/doctor/index.php
+                </a>
+            </div>
+            
+            <div class="credentials">
+                <p><strong>Note:</strong> Use credentials created by admin</p>
+            </div>
+            
+            <a href="doctor-access.php" class="btn-test" target="_blank">Test Doctor Portal →</a>
+        </div>
+
+        <!-- PHARMACIST PORTAL -->
+        <div class="portal-section pharmacist">
+            <h2><span class="icon">💊</span> PHARMACIST PORTAL</h2>
+            
+            <div class="url-box">
+                <strong>Login Page:</strong>
+                <a href="pharmacist-access.php" class="url-link" target="_blank">
+                    http://localhost/pelham/pharmacist-access.php
+                </a>
+            </div>
+            
+            <div class="url-box">
+                <strong>Dashboard:</strong>
+                <a href="pharmacist/index.php" class="url-link" target="_blank">
+                    http://localhost/pelham/pharmacist/index.php
+                </a>
+            </div>
+            
+            <div class="credentials">
+                <p><strong>Note:</strong> Use credentials created by admin</p>
+            </div>
+            
+            <a href="pharmacist-access.php" class="btn-test" target="_blank">Test Pharmacist Portal →</a>
+        </div>
+
+        <!-- ADMIN PORTAL -->
+        <div class="portal-section admin">
+            <h2><span class="icon">🔐</span> ADMIN PORTAL</h2>
+            
+            <div class="url-box">
+                <strong>Login Page:</strong>
+                <a href="portal-access.php" class="url-link" target="_blank">
+                    http://localhost/pelham/portal-access.php
+                </a>
+            </div>
+            
+            <div class="credentials">
+                <p><strong>Note:</strong> Use admin credentials set during installation</p>
+            </div>
+            
+            <a href="portal-access.php" class="btn-test" target="_blank">Test Admin Portal →</a>
+        </div>
+
+        <!-- MAIN PAGES -->
+        <div class="portal-section" style="border-left-color: #ffc107;">
+            <h2><span class="icon">🏠</span> MAIN PAGES</h2>
+            
+            <div class="url-box">
+                <strong>Home Page:</strong>
+                <a href="index.php" class="url-link" target="_blank">
+                    http://localhost/pelham/index.php
+                </a>
+            </div>
+            
+            <div class="url-box">
+                <strong>Main Login (Auto-redirect):</strong>
+                <a href="authentication/login.php" class="url-link" target="_blank">
+                    http://localhost/pelham/authentication/login.php
+                </a>
+            </div>
+            
+            <a href="index.php" class="btn-test" target="_blank">Go to Home Page →</a>
+        </div>
+
+        <!-- SETUP PAGES -->
+        <div class="portal-section" style="border-left-color: #6c757d;">
+            <h2><span class="icon">⚙️</span> SETUP & UTILITIES</h2>
+            
+            <div class="url-box">
+                <strong>Check Database:</strong>
+                <a href="check-database.php" class="url-link" target="_blank">
+                    http://localhost/pelham/check-database.php
+                </a>
+            </div>
+            
+            <div class="url-box">
+                <strong>Setup Pharmacist:</strong>
+                <a href="check-pharmacist.php" class="url-link" target="_blank">
+                    http://localhost/pelham/check-pharmacist.php
+                </a>
+            </div>
+            
+            <div class="url-box">
+                <strong>Setup Pharmacy Tables:</strong>
+                <a href="setup-pharmacy-tables.php" class="url-link" target="_blank">
+                    http://localhost/pelham/setup-pharmacy-tables.php
+                </a>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 40px; padding-top: 30px; border-top: 2px solid #e0e0e0;">
+            <p style="color: #6c757d;">
+                <strong>Pelham Clinic ECMS</strong> - Electronic Clinic Management System<br>
+                Modern Healthcare Management for Zambia
+            </p>
+        </div>
+    </div>
+</body>
+</html>

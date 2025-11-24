@@ -1,0 +1,4 @@
+﻿ALTER TABLE users ADD COLUMN password_hash VARCHAR(255) NOT NULL DEFAULT '';
+ALTER TABLE users ADD COLUMN phone VARCHAR(20) NULL;
+ALTER TABLE users ADD COLUMN role ENUM('admin', 'doctor', 'patient', 'receptionist') NOT NULL DEFAULT 'patient';
+ALTER TABLE users ADD COLUMN created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP;
